@@ -1129,7 +1129,7 @@ def draw_multiple_flow(stations, stages, node_x):
             "OUTLET" if index == len(stations) - 1 else f"CONNECTION {index}"
         )
         canvas.create_text(
-            node_x[index], cy + radius(station["A"]) + 36,
+            node_x[index], cy + radius(station["A"]) + 55,
             text=(
                 f"{name}\n"
                 f"T = {station['T']-273.15:.1f} °C\n"
@@ -1407,7 +1407,8 @@ multiple_result = tk.Label(
     multiple_frame,
     text="",
     font=("Arial", 10),
-    justify="left"
+    justify="left",
+    wraplength=380
 )
 multiple_result.pack(pady=5)
 
